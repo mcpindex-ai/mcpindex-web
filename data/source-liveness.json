@@ -1,7 +1,7 @@
 {
  "gate": "state=unavailable AND corroborated=1 AND kind=repo",
- "generated_at": "2026-12-09T03:51:12Z",
- "server_count": 2282,
+ "generated_at": "2026-12-10T03:50:38Z",
+ "server_count": 2283,
  "servers": {
   "agency.lona/trading": {
    "confirmed_unavailable": "2026-07-23",
@@ -22151,6 +22151,20 @@
    "state": "unavailable",
    "url": "https://github.com/kailayerhq/kai"
   },
+  "io.github.kaitoInfra/twitterapi-io-mcp-server": {
+   "confirmed_unavailable": "2026-12-10",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-09",
+   "state": "unavailable",
+   "url": "https://github.com/kaitoInfra/twitterapi-io-mcp-server"
+  },
   "io.github.kaleckh/authproof": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -31952,5 +31966,5 @@
    "url": "https://github.com/ErikThiart/simcloud"
   }
  },
- "url_count": 2083
+ "url_count": 2084
 }
