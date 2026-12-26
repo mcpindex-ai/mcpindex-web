@@ -1,7 +1,7 @@
 {
  "gate": "state=unavailable AND corroborated=1 AND kind=repo",
- "generated_at": "2026-12-13T03:50:22Z",
- "server_count": 2282,
+ "generated_at": "2026-12-26T03:50:33Z",
+ "server_count": 2316,
  "servers": {
   "agency.lona/trading": {
    "confirmed_unavailable": "2026-07-23",
@@ -395,6 +395,20 @@
    "state": "unavailable",
    "url": "https://github.com/andrewjgaber-commits/empire-distribution"
   },
+  "ai.arpi/arpi-mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/arpi-ai/arpi-mcp"
+  },
   "ai.atdev/supershopping": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -562,6 +576,34 @@
    "last_verified_accessible": "2026-11-22",
    "state": "unavailable",
    "url": "https://github.com/BuyWhere/buywhere"
+  },
+  "ai.certscore/mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/ergoveritas1-alt/certscore.ai"
+  },
+  "ai.certscore/mcp-light": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/ergoveritas1-alt/certscore.ai"
   },
   "ai.circulara/plugin": {
    "confirmed_unavailable": "2026-09-29",
@@ -758,20 +800,6 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/shawnazar/forkmate"
-  },
-  "ai.gatetest.www/gatetest": {
-   "confirmed_unavailable": "2026-10-13",
-   "evidence": {
-    "http_status": 404,
-    "methods": [
-     "github-api-authenticated",
-     "github-web-unauthenticated"
-    ],
-    "vantages": 2
-   },
-   "last_verified_accessible": "2026-10-04",
-   "state": "unavailable",
-   "url": "https://github.com/crclabs-hq/GateTest"
   },
   "ai.gemus/gemus": {
    "confirmed_unavailable": "2026-07-23",
@@ -1668,6 +1696,48 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/arjunkmrm/clock"
+  },
+  "ai.smithery/callmybot-cookbook-mcp-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/callmybot/cookbook-mcp-server"
+  },
+  "ai.smithery/callmybot-domoticz": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/callmybot/domoticz"
+  },
+  "ai.smithery/callmybot-hello-mcp-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/callmybot/hello-mcp-server"
   },
   "ai.smithery/clpi-clp-mcp": {
    "confirmed_unavailable": "2026-07-23",
@@ -2607,6 +2677,20 @@
    "state": "unavailable",
    "url": "https://github.com/saberapp/platform"
   },
+  "app.scfcontrolsplatform/mcp-server-scf": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/MarkAC007/mcp-server-scf"
+  },
   "app.takehub/mcp": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -2676,6 +2760,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/nicolascolombo/Almanac"
+  },
+  "ar.com.muovi/mcp-server": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/muovi-latam/mcp-server"
   },
   "at.designare/knowledge": {
    "confirmed_unavailable": "2026-07-23",
@@ -3040,6 +3138,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/vanmoose/truncus-mcp-server"
+  },
+  "com.accountingqb/accountingqb": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/RCOLKITT/AccountingQB-MCP"
   },
   "com.admaxxer/ads-manager": {
    "confirmed_unavailable": "2026-07-23",
@@ -3558,6 +3670,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/contextser/nodecel-cli"
+  },
+  "com.contrastcyber/api": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/UPinar/contrastapi"
   },
   "com.cortex-mem/memory": {
    "confirmed_unavailable": "2026-07-23",
@@ -4987,20 +5113,6 @@
    "state": "unavailable",
    "url": "https://github.com/magdielduboy96-debug/MIdax402"
   },
-  "com.mnemopay/gridstamp": {
-   "confirmed_unavailable": "2026-07-23",
-   "evidence": {
-    "http_status": 404,
-    "methods": [
-     "github-api-authenticated",
-     "github-web-unauthenticated"
-    ],
-    "vantages": 2
-   },
-   "last_verified_accessible": null,
-   "state": "unavailable",
-   "url": "https://github.com/mnemopay/gridstamp"
-  },
   "com.mobile-text-alerts/sms-mcp": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -6092,6 +6204,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/ryan-the-brodsky/tastemaker"
+  },
+  "com.teamwork/mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/teamwork/mcp"
   },
   "com.teclazo/mercadolibre": {
    "confirmed_unavailable": "2026-07-23",
@@ -7913,6 +8039,20 @@
    "state": "unavailable",
    "url": "https://github.com/Ondrej86/shopify-grid-garden"
   },
+  "eu.hlido/mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/ankitkapur1992-hlido/hlido-mcp"
+  },
   "eu.madeinro/rotv-mcp": {
    "confirmed_unavailable": "2026-11-03",
    "evidence": {
@@ -8542,6 +8682,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/AIBOLLINGMO/eustore"
+  },
+  "io.github.AILIFE1/cathedral-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/AILIFE1/Cathedral"
   },
   "io.github.AIWerk/mcp-server-cal": {
    "confirmed_unavailable": "2026-10-13",
@@ -9579,6 +9733,20 @@
    "state": "unavailable",
    "url": "https://github.com/CDCStream/captapi"
   },
+  "io.github.CREIntel/ndi-mcp-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/CREIntel/ndi-mcp-server"
+  },
   "io.github.CSOAI-ORG/agent-incident-reporter-mcp": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -10377,6 +10545,20 @@
    "state": "unavailable",
    "url": "https://github.com/agentbuilders/cli"
   },
+  "io.github.Deesmo/arch-tools-mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/Deesmo/Arch-AI-Tools"
+  },
   "io.github.Dewars30/fulcrum": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -10516,6 +10698,20 @@
    "last_verified_accessible": "2026-09-20",
    "state": "unavailable",
    "url": "https://github.com/Elemzir/KTA-Oracle"
+  },
+  "io.github.Elmoaid/tempograph": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/Elmoaid/TempoGraph"
   },
   "io.github.EmperorMew/voidly-mcp-server": {
    "confirmed_unavailable": "2026-07-23",
@@ -10880,6 +11076,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/gildara/mcp-server"
+  },
+  "io.github.Gingiris-1031/analook": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/Gingiris-1031/Competitor-analysis-tool"
   },
   "io.github.Goingparabolic/painprep-mcp-server": {
    "confirmed_unavailable": "2026-09-08",
@@ -11314,6 +11524,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/Jing7ao/seedance-mcp"
+  },
+  "io.github.Jmpy-me/jmpy-mcp-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/jmpy-me/jmpy-mcp-server"
   },
   "io.github.Jolymmiles/fusion-mcp": {
    "confirmed_unavailable": "2026-10-06",
@@ -12938,6 +13162,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/print-one/stack"
+  },
+  "io.github.ProAgentStore/platform": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/ProAgentStore/platform"
   },
   "io.github.ProgenyAlpha/lurk": {
    "confirmed_unavailable": "2026-10-20",
@@ -16201,6 +16439,20 @@
    "state": "unavailable",
    "url": "https://github.com/augee99/mcp-weather"
   },
+  "io.github.auroracapital/claude-ops-telegram-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/Lifecycle-Innovations-Limited/claude-ops"
+  },
   "io.github.avabuildsdata/mcp-us-business-data": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -16481,20 +16733,6 @@
    "state": "unavailable",
    "url": "https://github.com/benswork-space/priceof"
   },
-  "io.github.beremaran/godot-agent-loop": {
-   "confirmed_unavailable": "2026-11-03",
-   "evidence": {
-    "http_status": 404,
-    "methods": [
-     "github-api-authenticated",
-     "github-web-unauthenticated"
-    ],
-    "vantages": 2
-   },
-   "last_verified_accessible": "2026-10-25",
-   "state": "unavailable",
-   "url": "https://github.com/beremaran/godot-agent-loop"
-  },
   "io.github.bernie-b1stAI/b1brain-wiki": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -16648,6 +16886,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/bockenstette1/seedflip"
+  },
+  "io.github.bolivian-peru/baozi-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/bolivian-peru/baozi-mcp"
   },
   "io.github.brain-bbqs/neuro": {
    "confirmed_unavailable": "2026-07-23",
@@ -18021,6 +18273,20 @@
    "state": "unavailable",
    "url": "https://github.com/devp1/Personal_Insights"
   },
+  "io.github.dewtech-technologies/tubemind-secure-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/dewtech-technologies/tubemind-secure-mcp"
+  },
   "io.github.dexcom-inc/argocd-mcp": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -18706,6 +18972,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/edholofy/agentic-analytics"
+  },
+  "io.github.edithatogo/mchs": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/edithatogo/mchs"
   },
   "io.github.educlopez/sparkbites": {
    "confirmed_unavailable": "2026-07-23",
@@ -19812,6 +20092,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/getgapup/gapup-mcp"
+  },
+  "io.github.ghostswap1/mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/ghostswap1/ghostswap-agents"
   },
   "io.github.gigabrain-observer/google-docs-mcp-server": {
    "confirmed_unavailable": "2026-11-10",
@@ -21633,6 +21927,20 @@
    "state": "unavailable",
    "url": "https://github.com/jeresalmisto/calcfi-mcp"
   },
+  "io.github.jermayne36/heartwood-memory": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/jermayne36/heartwood-memory"
+  },
   "io.github.jessedu29260-netizen/bakeryos": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -21716,6 +22024,34 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/jmsaavedra/rendermark"
+  },
+  "io.github.jmthomasofficial/x402-agent-tools": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/jmthomasofficial/x402-mcp-server"
+  },
+  "io.github.jmthomasofficial/x402-mcp-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/jmthomasofficial/x402-mcp-server"
   },
   "io.github.jobrayan/codmir": {
    "confirmed_unavailable": "2026-07-23",
@@ -24069,20 +24405,6 @@
    "state": "unavailable",
    "url": "https://github.com/mohamedgb00714/autoplans-mcp"
   },
-  "io.github.mohantyajitesh/fusion-hcm-mcp-server": {
-   "confirmed_unavailable": "2026-09-01",
-   "evidence": {
-    "http_status": 404,
-    "methods": [
-     "github-api-authenticated",
-     "github-web-unauthenticated"
-    ],
-    "vantages": 2
-   },
-   "last_verified_accessible": "2026-08-16",
-   "state": "unavailable",
-   "url": "https://github.com/mohantyajitesh/fusion-hcm-mcp-server"
-  },
   "io.github.mollaie/kairos-connect": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -24586,6 +24908,20 @@
    "last_verified_accessible": "2026-09-20",
    "state": "unavailable",
    "url": "https://github.com/nikhilbhima/tabula-mcp"
+  },
+  "io.github.nikulk2992-jpg/prismhr-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/nikulk2992-jpg/prismhr-mcp"
   },
   "io.github.njlnaet/coderswap-mcp-server": {
    "confirmed_unavailable": "2026-07-23",
@@ -25203,6 +25539,20 @@
    "state": "unavailable",
    "url": "https://github.com/partstable/partsiq"
   },
+  "io.github.patwalls/pulse-mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/patwalls/pulse-mcp"
+  },
   "io.github.patwalls/slope-mcp": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -25216,6 +25566,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/patwalls/slope"
+  },
+  "io.github.patwalls/superhighway-mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/patwalls/superhighway-mcp"
   },
   "io.github.paulo2tab/certidao": {
    "confirmed_unavailable": "2026-07-23",
@@ -25328,6 +25692,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/perkinsandre/investra-app"
+  },
+  "io.github.peterjduffy/parsley-mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/peterjduffy/parsley-mcp"
   },
   "io.github.philipeke/nuria-intelligence": {
    "confirmed_unavailable": "2026-07-23",
@@ -25734,6 +26112,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/quantumskils-arch/momo-parser-mcp"
+  },
+  "io.github.qune-tech/ocds-mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/qune-tech/ocds-mcp"
   },
   "io.github.qxie3/phonon": {
    "confirmed_unavailable": "2026-07-23",
@@ -26182,6 +26574,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/remoas/app-store-screenshots"
+  },
+  "io.github.rendleyhq/rendley-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/rendleyhq/rendley-mcp"
   },
   "io.github.reservoirprotocol/relay-mcp": {
    "confirmed_unavailable": "2026-07-23",
@@ -26659,6 +27065,20 @@
    "state": "unavailable",
    "url": "https://github.com/russellshen1992/2o"
   },
+  "io.github.sailorpepe/undesirables-mcp-server": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/sailorpepe/undesirables-mcp-server"
+  },
   "io.github.salvisare/sensecritiq": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -26686,20 +27106,6 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/samith14/mos-aisley-cantina"
-  },
-  "io.github.saml7n/parbaked": {
-   "confirmed_unavailable": "2026-07-23",
-   "evidence": {
-    "http_status": 404,
-    "methods": [
-     "github-api-authenticated",
-     "github-web-unauthenticated"
-    ],
-    "vantages": 2
-   },
-   "last_verified_accessible": null,
-   "state": "unavailable",
-   "url": "https://github.com/saml7n/parbaked"
   },
   "io.github.samuelbushi/uizze": {
    "confirmed_unavailable": "2026-08-18",
@@ -27009,6 +27415,20 @@
    "state": "unavailable",
    "url": "https://github.com/seayniclabs/mooring"
   },
+  "io.github.sedis-ab/mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/sedis-ab/sedis-mcp"
+  },
   "io.github.semorehq/mcp-commerce": {
    "confirmed_unavailable": "2026-09-01",
    "evidence": {
@@ -27163,6 +27583,34 @@
    "state": "unavailable",
    "url": "https://github.com/shagarwal/agentdatamarketplace"
   },
+  "io.github.shashwatgtm/icp-intelligence-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/shashwatgtm/icp-intelligence-mcp"
+  },
+  "io.github.shashwatgtm/revenue-enablement-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/shashwatgtm/revenue-enablement-mcp"
+  },
   "io.github.shawndei/glimind": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -27190,20 +27638,6 @@
    "last_verified_accessible": "2026-11-01",
    "state": "unavailable",
    "url": "https://github.com/shemshallah/qtcl-mcp-server"
-  },
-  "io.github.sher1096/klinepic": {
-   "confirmed_unavailable": "2026-07-23",
-   "evidence": {
-    "http_status": 404,
-    "methods": [
-     "github-api-authenticated",
-     "github-web-unauthenticated"
-    ],
-    "vantages": 2
-   },
-   "last_verified_accessible": null,
-   "state": "unavailable",
-   "url": "https://github.com/sher1096/klinepic-agent-api-examples"
   },
   "io.github.shigetosidumeda-cyber/autonomath-mcp": {
    "confirmed_unavailable": "2026-07-28",
@@ -28633,6 +29067,20 @@
    "state": "unavailable",
    "url": "https://github.com/trycourier/courier-mcp"
   },
+  "io.github.tuannvm/mcp-trino": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/tuannvm/mcp-trino"
+  },
   "io.github.turbyho/mem-context": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -29865,6 +30313,20 @@
    "state": "unavailable",
    "url": "https://github.com/yakuphanycl/instinct"
   },
+  "io.github.yjhann33-design/korea-stock-insight-mcp": {
+   "confirmed_unavailable": "2026-12-15",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-06",
+   "state": "unavailable",
+   "url": "https://github.com/yjhann33-design/korea-stock-insight-mcp"
+  },
   "io.github.yk647/globalrules": {
    "confirmed_unavailable": "2026-07-23",
    "evidence": {
@@ -30340,6 +30802,20 @@
    "last_verified_accessible": null,
    "state": "unavailable",
    "url": "https://github.com/SatoshiAPI/satoshi-btc-api"
+  },
+  "io.scorecard/mcp": {
+   "confirmed_unavailable": "2026-12-22",
+   "evidence": {
+    "http_status": 404,
+    "methods": [
+     "github-api-authenticated",
+     "github-web-unauthenticated"
+    ],
+    "vantages": 2
+   },
+   "last_verified_accessible": "2026-12-13",
+   "state": "unavailable",
+   "url": "https://github.com/scorecard-ai/scorecard-node"
   },
   "io.setip/emailmcp": {
    "confirmed_unavailable": "2026-07-23",
@@ -31952,5 +32428,5 @@
    "url": "https://github.com/ErikThiart/simcloud"
   }
  },
- "url_count": 2083
+ "url_count": 2115
 }
